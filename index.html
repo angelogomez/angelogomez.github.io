@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PipTally Support</title>
+  <meta name="description" content="Support, privacy, and advertising transparency links for PipTally Domino Score.">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-accent: #14532d;
+      --card: rgba(255, 255, 255, 0.9);
+      --text: #0f172a;
+      --muted: #475569;
+      --line: rgba(15, 23, 42, 0.12);
+      --primary: #166534;
+      --primary-strong: #14532d;
+      --shadow: 0 24px 80px rgba(15, 23, 42, 0.24);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(34, 197, 94, 0.28), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(251, 191, 36, 0.18), transparent 24%),
+        linear-gradient(140deg, var(--bg) 0%, #111827 55%, var(--bg-accent) 100%);
+      padding: 32px 20px 48px;
+    }
+
+    .shell {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .hero,
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      padding: 40px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -40px -40px auto;
+      width: 220px;
+      height: 220px;
+      border-radius: 999px;
+      background: radial-gradient(circle, rgba(34, 197, 94, 0.24), transparent 68%);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(22, 101, 52, 0.08);
+      color: var(--primary-strong);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(40px, 6vw, 64px);
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+    }
+
+    .lead {
+      max-width: 720px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.65;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform 160ms ease, opacity 160ms ease, background 160ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .button.primary {
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-strong) 100%);
+    }
+
+    .button.secondary {
+      color: var(--primary-strong);
+      background: rgba(22, 101, 52, 0.08);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .card {
+      padding: 24px;
+      grid-column: span 6;
+    }
+
+    .card.full {
+      grid-column: 1 / -1;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+
+    p,
+    li {
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    ul {
+      margin: 14px 0 0;
+      padding-left: 18px;
+    }
+
+    .meta {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.06);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .footer {
+      margin-top: 18px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        padding: 28px;
+      }
+
+      .card {
+        grid-column: 1 / -1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">PipTally Domino Score</div>
+      <h1>Support that actually lands somewhere useful.</h1>
+      <p class="lead">
+        This site is the public home for PipTally support links, privacy details, and advertising transparency.
+        If you need help with the iPhone app, start here.
+      </p>
+      <div class="cta-row">
+        <a class="button primary" href="https://apps.apple.com/us/app/piptally-domino-score/id6759012699">Open on the App Store</a>
+        <a class="button secondary" href="/privacy-policy/">Privacy Policy</a>
+        <a class="button secondary" href="mailto:angelogomezencarnacion@gmail.com">Email Support</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Support details">
+      <article class="card">
+        <span class="meta">Quick help</span>
+        <h2>What PipTally is</h2>
+        <p>
+          PipTally is a fast domino score tracker built for quick match setup, clear score history,
+          and focused gameplay without unnecessary friction.
+        </p>
+        <ul>
+          <li>Offline-first score tracking</li>
+          <li>Clean ledger-style history</li>
+          <li>In-app support and privacy links that match the App Store listing</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="meta">Transparency</span>
+        <h2>Advertising authorization</h2>
+        <p>
+          PipTally uses a public <code>app-ads.txt</code> record so authorized ad sales are visible to partners and crawlers.
+          The file is published at the root of this domain.
+        </p>
+        <div class="cta-row">
+          <a class="button secondary" href="/app-ads.txt">Open app-ads.txt</a>
+        </div>
+      </article>
+
+      <article class="card full">
+        <span class="meta">Contact</span>
+        <h2>Need direct support?</h2>
+        <p>
+          Send an email to <a href="mailto:angelogomezencarnacion@gmail.com">angelogomezencarnacion@gmail.com</a>
+          and include your iPhone model, iOS version, and a short description of the issue so troubleshooting can start faster.
+        </p>
+      </article>
+    </section>
+
+    <p class="footer">PipTally support and policy pages for the iOS app.</p>
+  </main>
+</body>
+</html>
